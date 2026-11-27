@@ -1,0 +1,4 @@
+{"run_id": "20261127T182148Z", "ts": "2026-11-27T18:21:48.273470Z", "seq": 1, "kind": "run_start"}
+{"run_id": "20261127T182148Z", "ts": "2026-11-27T18:21:48.300995Z", "seq": 2, "kind": "stopped", "reason": "kill switch active at run start"}
+{"run_id": "20261127T182148Z", "ts": "2026-11-27T18:21:48.326096Z", "seq": 3, "kind": "digest", "path": "/home/hatch/workspace/agentware/project/traces/digest-20261127T182148Z.md", "processed": 0, "booked": 0, "replied": 0, "filed": 0, "queued": 0, "stopped": 0}
+{"run_id": "20261127T182148Z", "ts": "2026-11-27T18:21:48.326429Z", "seq": 4, "kind": "run_end"}

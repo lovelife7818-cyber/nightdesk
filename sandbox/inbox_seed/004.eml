@@ -1,0 +1,14 @@
+From: alice@example.com
+To: me@nightdesk.local
+Subject: Status update request
+Date: Fri, 27 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi,
+
+Could you send me a quick status update on the project when you get a chance?
+
+Thanks,
+Alice

@@ -1,0 +1,8 @@
+# NightDesk dependency list (planning stage — pinned during the build window)
+# Runtime is stdlib-first by design; the only planned third-party packages:
+
+httpx>=0.27        # live-model adapter only (mock mode needs nothing)
+pytest>=8.0        # tests: policy engine, firewall, trap regression set
+
+# Everything else — email parsing, calendar store, tracing, monitoring,
+# CLI — is Python 3.11+ standard library.
