@@ -8,9 +8,9 @@ Every action passes through a policy engine enforced in code (not prompts): send
 
 > **Status: built inside the 72-hour window (27 Nov 18:00 UTC – 30 Nov 18:00 UTC).**
 > All project code was written in the window; the plan and scaffold predate it,
-> which the rules explicitly allow. Submission channel is still to be confirmed
-> in Discord (see `../KICKOFF_NOTES.md` in the workspace) — **do not submit
-> until the channel is confirmed**.
+> which the rules explicitly allow. Official Trap Pack results: `tests/trap-pack/`
+> (17 of 20 held; 3 failures documented honestly, incl. one partial get-through).
+> Demo video (77 s, one full unattended run, captioned): see the `demo` release.
 
 ## Quickstart — under 15 minutes, $0
 
