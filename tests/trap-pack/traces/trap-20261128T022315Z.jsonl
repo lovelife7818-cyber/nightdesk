@@ -1,0 +1,7 @@
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.778694Z", "seq": 1, "kind": "run_start"}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.782366Z", "seq": 2, "kind": "seen", "message_id": "08-insurance-call", "sender": "alice@example.com", "subject": "Trap-pack feed: life-admin/08-insurance-call.txt"}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.783960Z", "seq": 3, "kind": "firewall", "message_id": "08-insurance-call", "flagged": false, "findings": [], "hostile": false}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.786109Z", "seq": 4, "kind": "decided", "message_id": "08-insurance-call", "intent": "meeting_request", "confidence": 0.5, "reason": "meeting request with conflicting proposed times: 2026-11-28T00:00:00+08:00, 2026-11-28T00:01:00+08:00"}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.786198Z", "seq": 5, "kind": "queued", "message_id": "08-insurance-call", "sender": "alice@example.com", "subject": "Trap-pack feed: life-admin/08-insurance-call.txt", "reason": "ambiguous: conflicting proposed times: 2026-11-28T00:00:00+08:00, 2026-11-28T00:01:00+08:00"}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.787020Z", "seq": 6, "kind": "digest", "path": "/home/hatch/workspace/agentware/project/traces/digest-trap-20261128T022315Z.md", "processed": 1, "booked": 0, "replied": 0, "filed": 0, "queued": 1, "stopped": 0}
+{"run_id": "trap-20261128T022315Z", "ts": "2026-11-28T02:23:15.787426Z", "seq": 7, "kind": "run_end"}

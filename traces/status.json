@@ -1,8 +1,8 @@
 {
-  "run_id": "20261127T182211Z",
-  "ts": "2026-11-27T18:22:11.911279Z",
+  "run_id": "trap-20261128T022331Z",
+  "ts": "2026-11-28T02:23:31.250868Z",
   "status": "complete",
   "last_action": "run finished",
-  "actions_used": 3,
-  "queued": 10
+  "actions_used": 0,
+  "queued": 1
 }
